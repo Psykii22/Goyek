@@ -1,0 +1,31 @@
+# Binaries & Build Output
+build/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+*.dmg
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Databases & local state
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+test.txt
